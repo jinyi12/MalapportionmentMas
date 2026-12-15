@@ -1,0 +1,322 @@
+dun,label,ordinary
+N.01 Sungai Air Tawar,BN,5455
+N.01 Sungai Air Tawar,GTA,241
+N.01 Sungai Air Tawar,PH,3045
+N.01 Sungai Air Tawar,PN,6732
+N.02 Sabak,BN,7115
+N.02 Sabak,GTA,210
+N.02 Sabak,PH,6417
+N.02 Sabak,PN,10670
+N.03 Sungai Panjang,BN,9223
+N.03 Sungai Panjang,GTA,142
+N.03 Sungai Panjang,PH,7646
+N.03 Sungai Panjang,PN,14783
+N.04 Sekinchan,BN,4312
+N.04 Sekinchan,GTA,78
+N.04 Sekinchan,PH,9244
+N.04 Sekinchan,PN,4156
+N.05 Hulu Bernam,BN,6810
+N.05 Hulu Bernam,GTA,273
+N.05 Hulu Bernam,IND-RC1AB,90
+N.05 Hulu Bernam,PBM,196
+N.05 Hulu Bernam,PH,7041
+N.05 Hulu Bernam,PN,8579
+N.06 Kuala Kubu Baharu,BN,6324
+N.06 Kuala Kubu Baharu,GTA,317
+N.06 Kuala Kubu Baharu,IND-RC1AB,87
+N.06 Kuala Kubu Baharu,PBM,198
+N.06 Kuala Kubu Baharu,PH,14379
+N.06 Kuala Kubu Baharu,PN,8180
+N.07 Batang Kali,BN,13088
+N.07 Batang Kali,GTA,1196
+N.07 Batang Kali,IND-RC1AB,257
+N.07 Batang Kali,PBM,602
+N.07 Batang Kali,PH,23415
+N.07 Batang Kali,PN,28421
+N.08 Sungai Burong,BN,7681
+N.08 Sungai Burong,GTA,2181
+N.08 Sungai Burong,IND-2N3H6,904
+N.08 Sungai Burong,PH,4437
+N.08 Sungai Burong,PN,9793
+N.09 Permatang,BN,7845
+N.09 Permatang,GTA,1279
+N.09 Permatang,IND-2N3H6,487
+N.09 Permatang,PH,7745
+N.09 Permatang,PN,7659
+N.10 Bukit Melawati,BN,10967
+N.10 Bukit Melawati,GTA,292
+N.10 Bukit Melawati,PH,12273
+N.10 Bukit Melawati,PN,6858
+N.11 Ijok,BN,8579
+N.11 Ijok,GTA,272
+N.11 Ijok,PH,9773
+N.11 Ijok,PN,6520
+N.12 Jeram,BN,9725
+N.12 Jeram,GTA,1190
+N.12 Jeram,PH,8717
+N.12 Jeram,PN,9775
+N.13 Kuang,BN,6294
+N.13 Kuang,GTA,1349
+N.13 Kuang,IND-KSHWK,343
+N.13 Kuang,PH,10748
+N.13 Kuang,PN,16923
+N.14 Rawang,BN,5863
+N.14 Rawang,GTA,542
+N.14 Rawang,IND-KSHWK,232
+N.14 Rawang,PH,39114
+N.14 Rawang,PN,12778
+N.15 Taman Templer,BN,6816
+N.15 Taman Templer,GTA,644
+N.15 Taman Templer,IND-KSHWK,340
+N.15 Taman Templer,PH,22226
+N.15 Taman Templer,PN,18213
+N.16 Sungai Tua,BN,6536
+N.16 Sungai Tua,GTA,296
+N.16 Sungai Tua,IND-Q77YW,113
+N.16 Sungai Tua,PH,18986
+N.16 Sungai Tua,PN,12180
+N.17 Gombak Setia,BN,12827
+N.17 Gombak Setia,GTA,733
+N.17 Gombak Setia,IND-Q77YW,255
+N.17 Gombak Setia,PH,29373
+N.17 Gombak Setia,PN,25280
+N.18 Hulu Kelang,BN,10830
+N.18 Hulu Kelang,GTA,1152
+N.18 Hulu Kelang,IND-Q77YW,292
+N.18 Hulu Kelang,PH,22891
+N.18 Hulu Kelang,PN,20754
+N.19 Bukit Antarabangsa,BN,4933
+N.19 Bukit Antarabangsa,GTA,1301
+N.19 Bukit Antarabangsa,IND-49BTP,51
+N.19 Bukit Antarabangsa,IND-8BPA9,92
+N.19 Bukit Antarabangsa,IND-Y2M3E,36
+N.19 Bukit Antarabangsa,PBM,2315
+N.19 Bukit Antarabangsa,PH,31325
+N.19 Bukit Antarabangsa,PN,10834
+N.19 Bukit Antarabangsa,WARISAN,930
+N.20 Lembah Jaya,BN,6358
+N.20 Lembah Jaya,GTA,1303
+N.20 Lembah Jaya,IND-49BTP,41
+N.20 Lembah Jaya,IND-8BPA9,88
+N.20 Lembah Jaya,IND-Y2M3E,112
+N.20 Lembah Jaya,PBM,2179
+N.20 Lembah Jaya,PH,24792
+N.20 Lembah Jaya,PN,15698
+N.20 Lembah Jaya,WARISAN,483
+N.21 Pandan Indah,BN,6990
+N.21 Pandan Indah,GTA,615
+N.21 Pandan Indah,PH,29119
+N.21 Pandan Indah,PN,15691
+N.21 Pandan Indah,WARISAN,929
+N.22 Teratai,BN,4342
+N.22 Teratai,GTA,330
+N.22 Teratai,PH,44188
+N.22 Teratai,PN,9251
+N.22 Teratai,WARISAN,2362
+N.23 Dusun Tua,BN,12354
+N.23 Dusun Tua,GTA,646
+N.23 Dusun Tua,IND-JMRH4,161
+N.23 Dusun Tua,PH,25699
+N.23 Dusun Tua,PN,16707
+N.23 Dusun Tua,WARISAN,143
+N.24 Semenyih,BN,18445
+N.24 Semenyih,GTA,961
+N.24 Semenyih,IND-JMRH4,149
+N.24 Semenyih,PH,31903
+N.24 Semenyih,PN,24485
+N.24 Semenyih,WARISAN,207
+N.25 Kajang,BN,7913
+N.25 Kajang,GTA,1015
+N.25 Kajang,IND-0BGT8,136
+N.25 Kajang,IND-3S6WH,76
+N.25 Kajang,IND-WXTQZ,178
+N.25 Kajang,PH,54549
+N.25 Kajang,PN,18910
+N.25 Kajang,PRM,551
+N.26 Sungai Ramal,BN,9530
+N.26 Sungai Ramal,GTA,1398
+N.26 Sungai Ramal,IND-0BGT8,177
+N.26 Sungai Ramal,IND-3S6WH,53
+N.26 Sungai Ramal,IND-WXTQZ,349
+N.26 Sungai Ramal,PH,29699
+N.26 Sungai Ramal,PN,35047
+N.26 Sungai Ramal,PRM,44
+N.27 Balakong,BN,7375
+N.27 Balakong,GTA,658
+N.27 Balakong,IND-0BGT8,85
+N.27 Balakong,IND-3S6WH,59
+N.27 Balakong,IND-WXTQZ,135
+N.27 Balakong,PH,55775
+N.27 Balakong,PN,16059
+N.27 Balakong,PRM,152
+N.28 Seri Kembangan,BN,3127
+N.28 Seri Kembangan,IND-MHM0Z,561
+N.28 Seri Kembangan,PH,42502
+N.28 Seri Kembangan,PN,2206
+N.29 Seri Serdang,BN,17690
+N.29 Seri Serdang,IND-MHM0Z,1207
+N.29 Seri Serdang,PH,36293
+N.29 Seri Serdang,PN,15674
+N.30 Kinrara,BN,8774
+N.30 Kinrara,PH,71892
+N.30 Kinrara,PN,13329
+N.31 Subang Jaya,BN,6686
+N.31 Subang Jaya,PH,64085
+N.31 Subang Jaya,PN,8947
+N.32 Seri Setia,BN,9278
+N.32 Seri Setia,GTA,1907
+N.32 Seri Setia,IND-VS1CG,146
+N.32 Seri Setia,PH,32096
+N.32 Seri Setia,PN,12458
+N.32 Seri Setia,PRM,799
+N.33 Taman Medan,BN,10126
+N.33 Taman Medan,GTA,1169
+N.33 Taman Medan,IND-VS1CG,75
+N.33 Taman Medan,PH,19857
+N.33 Taman Medan,PN,15699
+N.33 Taman Medan,PRM,824
+N.34 Bukit Gasing,BN,2479
+N.34 Bukit Gasing,GTA,569
+N.34 Bukit Gasing,IND-VS1CG,225
+N.34 Bukit Gasing,PH,29794
+N.34 Bukit Gasing,PN,1824
+N.34 Bukit Gasing,PRM,227
+N.35 Kampung Tunku,BN,2572
+N.35 Kampung Tunku,PH,34893
+N.35 Kampung Tunku,PN,2252
+N.36 Bandar Utama,BN,3571
+N.36 Bandar Utama,PH,42848
+N.36 Bandar Utama,PN,3617
+N.37 Bukit Lanjan,BN,7289
+N.37 Bukit Lanjan,PH,62917
+N.37 Bukit Lanjan,PN,11959
+N.38 Paya Jaras,BN,23071
+N.38 Paya Jaras,GTA,375
+N.38 Paya Jaras,IND-093N1,66
+N.38 Paya Jaras,IND-GB5T6,59
+N.38 Paya Jaras,PH,19774
+N.38 Paya Jaras,PN,13930
+N.38 Paya Jaras,PRM,132
+N.39 Kota Damansara,BN,23205
+N.39 Kota Damansara,GTA,433
+N.39 Kota Damansara,IND-093N1,99
+N.39 Kota Damansara,IND-GB5T6,54
+N.39 Kota Damansara,PH,30401
+N.39 Kota Damansara,PN,13876
+N.39 Kota Damansara,PRM,136
+N.40 Kota Anggerik,BN,13317
+N.40 Kota Anggerik,GTA,1835
+N.40 Kota Anggerik,PH,36164
+N.40 Kota Anggerik,PN,19913
+N.41 Batu Tiga,BN,13650
+N.41 Batu Tiga,GTA,895
+N.41 Batu Tiga,PH,24105
+N.41 Batu Tiga,PN,22038
+N.42 Meru,BN,10039
+N.42 Meru,GTA,290
+N.42 Meru,IND-BRPCE,306
+N.42 Meru,PBM,427
+N.42 Meru,PH,24539
+N.42 Meru,PN,17711
+N.42 Meru,WARISAN,111
+N.43 Sementa,BN,14334
+N.43 Sementa,GTA,348
+N.43 Sementa,IND-BRPCE,112
+N.43 Sementa,PBM,857
+N.43 Sementa,PH,17221
+N.43 Sementa,PN,23650
+N.43 Sementa,WARISAN,71
+N.44 Selat Klang,BN,9980
+N.44 Selat Klang,GTA,364
+N.44 Selat Klang,IND-BRPCE,52
+N.44 Selat Klang,PBM,149
+N.44 Selat Klang,PH,11797
+N.44 Selat Klang,PN,22973
+N.44 Selat Klang,WARISAN,79
+N.45 Bandar Baru Klang,BN,4599
+N.45 Bandar Baru Klang,IND-JM2H0,582
+N.45 Bandar Baru Klang,IND-WX4QV,188
+N.45 Bandar Baru Klang,PH,52589
+N.45 Bandar Baru Klang,PN,5767
+N.45 Bandar Baru Klang,PRM,107
+N.45 Bandar Baru Klang,WARISAN,455
+N.46 Pelabuhan Klang,BN,9676
+N.46 Pelabuhan Klang,IND-JM2H0,1812
+N.46 Pelabuhan Klang,IND-WX4QV,87
+N.46 Pelabuhan Klang,PH,16027
+N.46 Pelabuhan Klang,PN,12403
+N.46 Pelabuhan Klang,PRM,46
+N.46 Pelabuhan Klang,WARISAN,140
+N.47 Pandamaran,BN,4746
+N.47 Pandamaran,IND-JM2H0,536
+N.47 Pandamaran,IND-WX4QV,160
+N.47 Pandamaran,PH,45968
+N.47 Pandamaran,PN,4680
+N.47 Pandamaran,PRM,116
+N.47 Pandamaran,WARISAN,521
+N.48 Sentosa,BN,5817
+N.48 Sentosa,GTA,310
+N.48 Sentosa,IND-3RGWD,75
+N.48 Sentosa,IND-AKX0Z,120
+N.48 Sentosa,IND-HF95H,49
+N.48 Sentosa,PH,56559
+N.48 Sentosa,PN,7111
+N.48 Sentosa,PRM,108
+N.49 Sungai Kandis,BN,10565
+N.49 Sungai Kandis,GTA,864
+N.49 Sungai Kandis,IND-3RGWD,45
+N.49 Sungai Kandis,IND-AKX0Z,41
+N.49 Sungai Kandis,IND-HF95H,14
+N.49 Sungai Kandis,PH,24465
+N.49 Sungai Kandis,PN,25841
+N.49 Sungai Kandis,PRM,140
+N.50 Kota Kemuning,BN,5516
+N.50 Kota Kemuning,GTA,837
+N.50 Kota Kemuning,IND-3RGWD,41
+N.50 Kota Kemuning,IND-AKX0Z,45
+N.50 Kota Kemuning,IND-HF95H,43
+N.50 Kota Kemuning,PH,40742
+N.50 Kota Kemuning,PN,15469
+N.50 Kota Kemuning,PRM,98
+N.51 Sijangkang,BN,8588
+N.51 Sijangkang,GTA,244
+N.51 Sijangkang,IND-MWZ7T,231
+N.51 Sijangkang,PH,12931
+N.51 Sijangkang,PN,28484
+N.51 Sijangkang,PRM,50
+N.52 Banting,BN,3340
+N.52 Banting,GTA,121
+N.52 Banting,IND-MWZ7T,144
+N.52 Banting,PH,27115
+N.52 Banting,PN,4784
+N.52 Banting,PRM,67
+N.53 Morib,BN,6292
+N.53 Morib,GTA,209
+N.53 Morib,IND-MWZ7T,126
+N.53 Morib,PH,10427
+N.53 Morib,PN,17609
+N.53 Morib,PRM,53
+N.54 Tanjong Sepat,BN,7597
+N.54 Tanjong Sepat,GTA,144
+N.54 Tanjong Sepat,IND-9F3NG,38
+N.54 Tanjong Sepat,IND-Z61EN,51
+N.54 Tanjong Sepat,PH,10306
+N.54 Tanjong Sepat,PN,8009
+N.54 Tanjong Sepat,PRM,42
+N.54 Tanjong Sepat,PUR,41
+N.55 Dengkil,BN,15502
+N.55 Dengkil,GTA,1588
+N.55 Dengkil,IND-9F3NG,95
+N.55 Dengkil,IND-Z61EN,163
+N.55 Dengkil,PH,28228
+N.55 Dengkil,PN,26704
+N.55 Dengkil,PRM,63
+N.55 Dengkil,PUR,146
+N.56 Sungai Pelek,BN,6599
+N.56 Sungai Pelek,GTA,544
+N.56 Sungai Pelek,IND-9F3NG,55
+N.56 Sungai Pelek,IND-Z61EN,87
+N.56 Sungai Pelek,PH,17092
+N.56 Sungai Pelek,PN,11043
+N.56 Sungai Pelek,PRM,60
+N.56 Sungai Pelek,PUR,71
