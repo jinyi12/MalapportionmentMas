@@ -114,7 +114,7 @@ python figures.py
 
 | File | Description | Source & License |
 | --- | --- | --- |
-| `seats.csv`, `units.csv` | GE15 registered electors across 222 parliamentary seats and 138 DUNs (Selangor 56, Sarawak 82), plus EPSG:6933 land areas ($	ext{km}^2$). | [ElectionData.MY GE15 Voter Roll](https://electiondata.my/data-catalogue/voter-roll-anonymised-ge15/) & [MECo](https://github.com/Thevesh/paper-meco-maps/tree/7266f4e3539a64a9cba0bc60500b9f0a234458b1) (CC0) |
+| `seats.csv`, `units.csv` | GE15 registered electors across 222 parliamentary seats and 138 DUNs (Selangor 56, Sarawak 82), plus EPSG:6933 land areas ($\text{km}^2$). | [ElectionData.MY GE15 Voter Roll](https://electiondata.my/data-catalogue/voter-roll-anonymised-ge15/) & [MECo](https://github.com/Thevesh/paper-meco-maps/tree/7266f4e3539a64a9cba0bc60500b9f0a234458b1) (CC0) |
 | `edges.csv` | Shared-boundary adjacency pairs on unsimplified 2018 Peninsular and 2015 Sarawak DUN polygons (1-indexed in CSV, 0-indexed in Python). | [Malaysian Election Corpus (MECo)](https://github.com/Thevesh/paper-meco-maps/tree/7266f4e3539a64a9cba0bc60500b9f0a234458b1) (CC0) |
 | `ordinary.csv`, `other.csv` | GE15 polling-stream ordinary votes by Selangor DUN/coalition (`ordinary.csv`, including Tanjong Karang MUDA with PH, tested separately in sensitivity checks) and seat-level advance/postal votes (`other.csv`). | [ElectionData.MY Polling Stream Returns](https://electiondata.my/data-catalogue/saluran-ballots-ge15/) (CC0) |
 | `seats.geojson`, `units.geojson` | Coverage-simplified boundaries (Lambert azimuthal equal-area centered at 4° N, 110° E; 120 m parliamentary, 15 m assembly; 5-decimal lon/lat). | [MECo](https://github.com/Thevesh/paper-meco-maps/tree/7266f4e3539a64a9cba0bc60500b9f0a234458b1) (CC0) |
